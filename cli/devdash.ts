@@ -32,7 +32,7 @@ function scan(root: string, depth: number): Data {
   const found: Repo[] = [];
 
   function walk(dir: string, level: number): void {
-    if (level > depth) return;
+    if (level >= depth) return;
     let entries;
     try {
       entries = readdirSync(dir, { withFileTypes: true });
