@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevDash — repository dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◈</span>
+      <div>
+        <h1>DevDash</h1>
+        <p id="subtitle">Your repositories, at a glance</p>
+      </div>
+    </div>
+    <button id="refresh" class="btn" type="button">↻ Refresh</button>
+  </header>
+
+  <main>
+    <section class="stats" id="stats" aria-label="Summary"></section>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search name, branch, path…" autocomplete="off">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all" type="button">All</button>
+        <button class="chip" data-filter="dirty" type="button">Dirty</button>
+        <button class="chip" data-filter="clean" type="button">Clean</button>
+      </div>
+      <label class="sort">Sort
+        <select id="sort">
+          <option value="name">Name</option>
+          <option value="recent">Recent commit</option>
+          <option value="changes">Changes</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden>No repositories match those filters.</p>
+    <p class="empty" id="error" hidden></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

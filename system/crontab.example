@@ -1,0 +1,5 @@
+# Example cronie entry for Termux: refresh the repo index every 15 minutes.
+# Adjust the path to match your installation, then run `crontab crontab.example`.
+SHELL=/data/data/com.termux/files/usr/bin/bash
+PATH=/data/data/com.termux/files/usr/bin:/bin:/usr/bin
+*/15 * * * * /data/data/com.termux/files/home/devdash/system/refresh.sh >> /data/data/com.termux/files/home/devdash/logs/refresh.log 2>&1

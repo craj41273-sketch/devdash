@@ -1,0 +1,4 @@
+data/repos.json
+logs/
+__pycache__/
+*.pyc
