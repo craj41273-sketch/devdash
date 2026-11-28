@@ -138,6 +138,18 @@ a.remote:hover { text-decoration: underline; }
 
 .empty { color: var(--muted); text-align: center; padding: 40px 0; }
 
+.links {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.links h2 { margin: 0 0 8px; color: var(--text); font-size: 14px; }
+.links ul { margin: 0; padding-left: 18px; }
+.links a { color: var(--accent); text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+
 @media (max-width: 600px) {
   .topbar { padding: 14px 16px; }
   main { padding: 16px; }

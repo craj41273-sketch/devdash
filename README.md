@@ -153,6 +153,16 @@ HTTP endpoints exposed by `serve.ts`:
 
 For a fully working UI, use the server; opening `web/index.html` directly with `file://` may block the `fetch()` calls in some browsers.
 
+### Developer links
+
+The dashboard footer includes a curated links section:
+
+| Link | URL |
+| --- | --- |
+| Free for Developers | https://free-for.dev |
+| free-for-dev source | https://github.com/ripienaar/free-for-dev |
+| DevDash on GitHub | https://github.com/craj41273-sketch/devdash |
+
 ---
 
 ## CLI reference
