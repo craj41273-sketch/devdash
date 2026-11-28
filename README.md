@@ -79,7 +79,7 @@ devdash/
 │   └── scan.sh              canonical bash scanner / JSON emitter
 ├── data/
 │   ├── .gitkeep
-│   └── repos.json           generated index (gitignored)
+│   └── repos.json           generated index (committed Pages snapshot)
 ├── logs/
 │   └── .gitkeep
 ├── web/
@@ -128,6 +128,16 @@ cd ~/devdash && bun serve.ts
 ```
 
 Then open <http://localhost:3000/web/>.
+
+---
+
+## GitHub Pages
+
+Live site: https://craj41273-sketch.github.io/devdash/
+
+The repo root has an `index.html` that redirects to `/web/`. `.github/workflows/static.yml` publishes the whole repository on every push to `main`.
+
+Pages is static, so it cannot run the scanner. `data/repos.json` is committed as a snapshot and the Refresh button simply reloads it when `/api/refresh` is unavailable. To update the snapshot, run `devdash-refresh`, then commit `data/repos.json`.
 
 ---
 

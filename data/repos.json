@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-11-21T16:50:07Z",
+  "root": "/data/data/com.termux/files/home",
+  "count": 7,
+  "repos": [
+    {"name": "agency-agents", "path": "/data/data/com.termux/files/home/agency-agents", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-11-08T18:27:04-06:00", "remote": "https://github.com/msitarzewski/agency-agents.git"},
+    {"name": "bla", "path": "/data/data/com.termux/files/home/bla", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-11-21T14:44:17+08:00", "remote": "https://github.com/qybaihe/bla.git"},
+    {"name": "devdash", "path": "/data/data/com.termux/files/home/devdash", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-11-21T22:16:27+05:30", "remote": "https://github.com/craj41273-sketch/devdash.git"},
+    {"name": "lemo-opuscar", "path": "/data/data/com.termux/files/home/lemo-opuscar", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-11-20T15:29:15+11:00", "remote": "https://github.com/lemomo-ai/lemo-opuscar.git"},
+    {"name": "llm-agent-security-skills", "path": "/data/data/com.termux/files/home/llm-agent-security-skills", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-04-11T11:46:55+10:00", "remote": "https://github.com/45ck/llm-agent-security-skills.git"},
+    {"name": "ponytail", "path": "/data/data/com.termux/files/home/ponytail", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-10-29T12:59:31+01:00", "remote": "https://github.com/DietrichGebert/ponytail.git"},
+    {"name": "rea", "path": "/data/data/com.termux/files/home/rea", "branch": "main", "dirty": false, "changes": 0, "lastCommit": "2026-11-21T10:31:17-05:00", "remote": "https://github.com/morluto/rea.git"}
+  ]
+}

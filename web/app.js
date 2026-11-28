@@ -139,12 +139,16 @@ function render() {
 async function load(refresh = false) {
   errorBox.hidden = true;
   try {
-    let response;
+    let response = null;
     if (refresh && location.protocol !== "file:") {
-      response = await fetch("/api/refresh", { method: "POST" });
-    } else {
-      response = await fetch("../data/repos.json", { cache: "no-store" });
+      try {
+        const refreshed = await fetch("/api/refresh", { method: "POST" });
+        if (refreshed.ok) response = refreshed;
+      } catch {
+        // Static hosts have no refresh API; fall back to the committed snapshot.
+      }
     }
+    if (!response) response = await fetch("../data/repos.json", { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
     render();
